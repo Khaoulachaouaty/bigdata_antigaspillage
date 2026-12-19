@@ -1,0 +1,179 @@
+===== ESPACE DISQUE WSL AVANT =====
+/dev/sdd       1007G  5.8G  950G   1% /
+
+===== 1. SUPPRESSION DE HADOOP / HDFS =====
+Taille de Hadoop : 1.3G
+Stopping nodemanagers
+Stopping resourcemanager
+Stopping namenodes on [localhost]
+Stopping datanodes
+Stopping secondary namenodes [khaoula]
+Suppression : /home/khaoula/hadoopdata/hdfs/namenode (1.1M)
+Suppression : /home/khaoula/hadoopdata/hdfs/datanode (15M)
+Suppression : /home/khaoula/hadoop-3.5.0 (1.3G)
+Suppression : /home/khaoula/hadoop-3.5.0.tar.gz (555M)
+
+===== 2. NETTOYAGE DE ~/.bashrc =====
+Lignes retirées :
+120:export HADOOP_HOME=$HOME/hadoop-3.5.0
+121:export PATH=$PATH:$HADOOP_HOME/bin:$HADOOP_HOME/sbin
+Sauvegarde : ~/.bashrc.avant_suppression_hadoop
+
+===== ESPACE DISQUE WSL APRES =====
+/dev/sdd       1007G  4.0G  952G   1% /
+
+===== 3. BIBLIOTHEQUES PYTHON =====
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: /home/khaoula/spark-venv/bin/python -m pip install --upgrade pip
+OK
+pyspark 4.3.0 | pandas 2.3.3
+openjdk version "17.0.21.1" 2026-11-17
+
+===== 4. SCRIPTS BIG DATA =====
+
+>>> 01_ingestion_parquet
+
+===== 1. INGESTION =====
+Lignes dans le CSV brut : 234005
+Lignes après nettoyage   : 232710
+Lignes supprimées        : 1295 (quantité <= 0 ou valeur manquante)
+Période : du 2021-01-02 au 2022-09-30 — 600 jours d'ouverture, 149 produits
+
+Aperçu des données nettoyées :
++----------+-----+-------------+--------------------+--------+----------+----------------+-----+----+------------+
+|date      |time |ticket_number|article             |Quantity|unit_price|chiffre_affaires|annee|mois|jour_semaine|
++----------+-----+-------------+--------------------+--------+----------+----------------+-----+----+------------+
+|2021-01-02|08:38|150040       |BAGUETTE            |1.0     |0.9       |0.9             |2021 |1   |Saturday    |
+|2021-01-02|08:38|150040       |PAIN AU CHOCOLAT    |3.0     |1.2       |3.6             |2021 |1   |Saturday    |
+|2021-01-02|09:14|150041       |PAIN AU CHOCOLAT    |2.0     |1.2       |2.4             |2021 |1   |Saturday    |
+|2021-01-02|09:14|150041       |PAIN                |1.0     |1.15      |1.15            |2021 |1   |Saturday    |
+|2021-01-02|09:25|150042       |TRADITIONAL BAGUETTE|5.0     |1.2       |6.0             |2021 |1   |Saturday    |
++----------+-----+-------------+--------------------+--------+----------+----------------+-----+----+------------+
+only showing top 5 rows
+
+===== STOCKAGE =====
+CSV brut        : 14.68 Mo
+Parquet (lake)  : 2.04 Mo
+Gain de place   : 86 %
+Données enregistrées dans : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/lake/ventes_nettoyees
+
+>>> 02_analyses_spark
+|DOUCEUR D HIVER       |1.0            |3.0             |3.0       |
+|SACHET DE VIENNOISERIE|1.0            |4.0             |4.0       |
+|PAIN NOIR             |1.0            |0.6             |0.6       |
+|PLAT 6.50E            |1.0            |6.5             |6.5       |
+|REDUCTION SUCREES 24  |1.0            |15.0            |15.0      |
+|TARTELETTE COCKTAIL   |2.0            |6.0             |3.0       |
++----------------------+---------------+----------------+----------+
+only showing top 10 rows
+===== E. PRODUITS AUX VENTES LES PLUS REGULIERES (CV croissant) =====
++----------------+-------------------+----------+--------------+----------------+---------------------+
+|article         |moyenne_quotidienne|ecart_type|jours_observes|jours_sans_vente|coefficient_variation|
++----------------+-------------------+----------+--------------+----------------+---------------------+
+|BANETTINE       |4.88               |2.21      |637           |42              |0.45                 |
+|COMPLET         |5.57               |2.82      |637           |45              |0.51                 |
+|BAGUETTE        |34.78              |18.64     |637           |37              |0.54                 |
+|MOISSON         |5.3                |2.94      |637           |45              |0.55                 |
+|SPECIAL BREAD   |8.62               |4.7       |637           |39              |0.55                 |
+|VIENNOISE       |3.57               |2.06      |61            |11              |0.58                 |
+|COUPE           |37.05              |21.98     |637           |37              |0.59                 |
+|BANETTE         |35.9               |21.33     |637           |37              |0.59                 |
+|PAIN AUX RAISINS|4.3                |2.64      |637           |55              |0.61                 |
+|PAIN BANETTE    |4.76               |2.89      |637           |47              |0.61                 |
++----------------+-------------------+----------+--------------+----------------+---------------------+
+only showing top 10 rows
+Nombre de produits réguliers : 59
+===== F. VENTES MOYENNES PAR JOUR DE LA SEMAINE =====
++------------+-------------------------+----------------+
+|jour_semaine|quantite_moyenne_par_jour|nb_jours_ouverts|
++------------+-------------------------+----------------+
+|Sunday      |919.8                    |91              |
+|Saturday    |691.7                    |90              |
+|Monday      |545.6                    |88              |
+|Friday      |532.3                    |91              |
+|Wednesday   |512.5                    |62              |
+|Thursday    |508.0                    |89              |
+|Tuesday     |480.9                    |89              |
++------------+-------------------------+----------------+
+
+Résultats Parquet : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/lake/analyses
+Résultats CSV     : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/resultats
+
+>>> 03_prevision_mllib
++------------------------------------+----+-----+
+
+Meilleur modèle : Gradient-Boosted Trees
+
+===== 4. IMPORTANCE DES VARIABLES =====
+  article_index          0.470
+  mois                   0.147
+  jour_mois              0.112
+  lag_1                  0.089
+  moyenne_meme_jour_4    0.049
+  jour_semaine           0.038
+  week_end               0.027
+  moyenne_7              0.027
+  lag_7                  0.024
+  moyenne_28             0.017
+
+===== 5. ERREUR PAR PRODUIT (meilleur modèle) =====
++--------------------+--------------------+-----------------+-----+-----+-------------+
+|article             |ventes_moyennes_test|prevision_moyenne|MAE  |RMSE |MAE_reference|
++--------------------+--------------------+-----------------+-----+-----+-------------+
+|TRADITIONAL BAGUETTE|301.26              |281.24           |43.12|62.07|119.52       |
+|CROISSANT           |75.36               |73.24            |16.66|22.42|33.63        |
+|PAIN AU CHOCOLAT    |62.26               |58.66            |12.81|19.51|26.08        |
+|COUPE               |52.34               |53.31            |9.22 |12.21|17.15        |
+|BANETTE             |51.59               |54.84            |10.19|13.53|18.17        |
+|BAGUETTE            |45.79               |47.89            |10.05|12.87|14.16        |
+|CEREAL BAGUETTE     |13.8                |14.95            |2.97 |4.23 |5.25         |
+|SPECIAL BREAD       |11.64               |11.74            |2.33 |3.04 |3.47         |
+|BOULE 400G          |10.9                |10.62            |3.43 |5.4  |4.81         |
+|TARTELETTE          |9.78                |10.26            |4.54 |5.9  |4.99         |
+|CAMPAGNE            |9.6                 |9.84             |2.39 |3.14 |3.93         |
+|VIK BREAD           |9.57                |9.43             |3.12 |3.86 |4.54         |
+|FORMULE SANDWICH    |9.51                |10.0             |3.87 |4.84 |4.06         |
+|COOKIE              |9.26                |9.07             |3.82 |4.97 |5.51         |
+|BOULE 200G          |8.61                |8.05             |2.22 |2.85 |2.72         |
++--------------------+--------------------+-----------------+-----+-----+-------------+
+only showing top 15 rows
+
+Graphiques : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/resultats/graphiques
+Modèle sauvegardé : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/modeles/modele_prevision
+
+>>> 04_recommandations
+netlib-blas: JNI_OnLoad: dlopen(libblas.so.3) failed: libblas.so.3: cannot open shared object file: No such file or directory
+
+Dernière date connue : 2022-09-30 -> prévision pour le 2022-10-01
+Fichier de stock créé (stock = 0 partout) : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/donnees/stock_utilisable.csv
+
+===== RECOMMANDATIONS POUR LE 2022-10-01 =====
++----------+--------------------+---------+-----+--------------+--------------+----------------+----------------------+-------------------+-------+------------------+
+|date      |article             |prevision|MAE  |marge_securite|quantite_cible|stock_utilisable|jours_avant_peremption|quantite_a_preparer|surplus|reduction_proposee|
++----------+--------------------+---------+-----+--------------+--------------+----------------+----------------------+-------------------+-------+------------------+
+|2022-10-01|TRADITIONAL BAGUETTE|195.2    |43.12|21.6          |217           |0.0             |1                     |217                |-195.2 |0                 |
+|2022-10-01|COUPE               |35.2     |9.22 |4.6           |40            |0.0             |1                     |40                 |-35.2  |0                 |
+|2022-10-01|PAIN AU CHOCOLAT    |34.0     |12.81|6.4           |41            |0.0             |1                     |41                 |-34.0  |0                 |
+|2022-10-01|CROISSANT           |33.2     |16.66|8.3           |42            |0.0             |1                     |42                 |-33.2  |0                 |
+|2022-10-01|BAGUETTE            |32.6     |10.05|5.0           |38            |0.0             |1                     |38                 |-32.6  |0                 |
+|2022-10-01|BANETTE             |31.7     |10.19|5.1           |37            |0.0             |1                     |37                 |-31.7  |0                 |
+|2022-10-01|CEREAL BAGUETTE     |9.1      |2.97 |1.5           |11            |0.0             |1                     |11                 |-9.1   |0                 |
+|2022-10-01|VIK BREAD           |9.1      |3.12 |1.6           |11            |0.0             |1                     |11                 |-9.1   |0                 |
+|2022-10-01|SPECIAL BREAD       |8.7      |2.33 |1.2           |10            |0.0             |1                     |10                 |-8.7   |0                 |
+|2022-10-01|CAMPAGNE            |7.6      |2.39 |1.2           |9             |0.0             |1                     |9                  |-7.6   |0                 |
+|2022-10-01|BOULE 200G          |7.5      |2.22 |1.1           |9             |0.0             |1                     |9                  |-7.5   |0                 |
+|2022-10-01|TARTELETTE          |6.8      |4.54 |2.3           |10            |0.0             |1                     |10                 |-6.8   |0                 |
+|2022-10-01|BOULE 400G          |6.6      |3.43 |1.7           |9             |0.0             |1                     |9                  |-6.6   |0                 |
+|2022-10-01|ECLAIR              |6.5      |3.14 |1.6           |9             |0.0             |1                     |9                  |-6.5   |0                 |
+|2022-10-01|FICELLE             |5.7      |1.72 |0.9           |7             |0.0             |1                     |7                  |-5.7   |0                 |
+|2022-10-01|MOISSON             |5.3      |1.76 |0.9           |7             |0.0             |1                     |7                  |-5.3   |0                 |
+|2022-10-01|COOKIE              |5.1      |3.82 |1.9           |7             |0.0             |1                     |7                  |-5.1   |0                 |
+|2022-10-01|FORMULE SANDWICH    |5.1      |3.87 |1.9           |7             |0.0             |1                     |7                  |-5.1   |0                 |
+|2022-10-01|COMPLET             |4.9      |1.55 |0.8           |6             |0.0             |1                     |6                  |-4.9   |0                 |
+|2022-10-01|BANETTINE           |4.8      |1.48 |0.7           |6             |0.0             |1                     |6                  |-4.8   |0                 |
++----------+--------------------+---------+-----+--------------+--------------+----------------+----------------------+-------------------+-------+------------------+
+only showing top 20 rows
+Recommandations enregistrées : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/resultats/recommandations.csv
+
+===== TERMINE =====

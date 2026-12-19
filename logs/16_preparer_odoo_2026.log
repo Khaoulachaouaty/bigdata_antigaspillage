@@ -1,0 +1,50 @@
+﻿**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261212090914
+Nom d'utilisateur : KHAOULA\khaou
+Utilisateur runAs :  KHAOULA\khaou
+Nom de la configuration : 
+Ordinateur : KHAOULA (Microsoft Windows NT 10.0.26100.0)
+Application hôte : C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\khaou\Desktop\projet-anti-gaspillage\outils\preparer_odoo_2026.ps1 -Admin
+ID de processus : 11692
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Arret d'Odoo...
+1. Mise a jour du module anti_gaspillage...
+
+Code retour : 0
+2. Creation des ventes 2026 (rejouees depuis le dataset)...
+
+===== DONNEES ODOO 2026 (ventes rejouees depuis le dataset) =====
+Produit existant : [BAG-001] Traditional Baguette prix 0.2
+Produit existant : [CRO-001] Croissant prix 1.2
+Produit existant : [PC-001] Pain au chocolat prix 1.5
+Produit cree : [BAG-002] Baguette prix 0.93
+Produit cree : [BAN-001] Banette prix 1.08
+Produit cree : [COU-001] Coupe prix 0.15
+Produit cree : [BAG-003] Cereal Baguette prix 1.28
+Produit cree : [SPE-001] Special Bread prix 2.46
+  ... 15 commandes
+  ... 30 commandes
+  ... 45 commandes
+  ... 60 commandes
+  ... 75 commandes
+Commandes creees : 88 | lignes : 703 | du 2026-09-13 au 2026-12-11
+Stock Traditional Baguette avant/apres : 108.0 / 108.0
+OK : donnees 2026 enregistrees, stock inchange.
+
+Redemarrage d'Odoo...
+PS>Erreur de terminaison (Invoke-WebRequest) : « Le délai de l’opération a expiré. »
+Odoo repond sur http://localhost:8069
+TERMINE
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261212091101
+**********************

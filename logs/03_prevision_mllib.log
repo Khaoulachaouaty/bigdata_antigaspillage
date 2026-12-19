@@ -1,0 +1,66 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/11 13:30:40 WARN Utils: Your hostname, khaoula, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/11 13:30:40 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/11 13:30:41 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+netlib-blas: JNI_OnLoad: dlopen(libblas.so.3) failed: libblas.so.3: cannot open shared object file: No such file or directory
+
+===== 1. PRODUITS RETENUS POUR LA PREVISION =====
+Nombre de produits : 49
+
+===== 2. DECOUPAGE =====
+Entraînement : 22998 lignes (avant 2022-07-01)
+Test         : 4321 lignes (à partir du 2022-07-01)
+Entraînement : Random Forest ...
+Entraînement : Gradient-Boosted Trees ...
+
+===== 3. EVALUATION SUR LA PERIODE DE TEST =====
++------------------------------------+----+-----+
+|modele                              |MAE |RMSE |
++------------------------------------+----+-----+
+|Référence naïve (moy. 4 mêmes jours)|7.21|23.18|
+|Random Forest                       |5.17|17.3 |
+|Gradient-Boosted Trees              |4.08|10.88|
++------------------------------------+----+-----+
+
+Meilleur modèle : Gradient-Boosted Trees
+
+===== 4. IMPORTANCE DES VARIABLES =====
+  article_index          0.470
+  mois                   0.147
+  jour_mois              0.112
+  lag_1                  0.089
+  moyenne_meme_jour_4    0.049
+  jour_semaine           0.038
+  week_end               0.027
+  moyenne_7              0.027
+  lag_7                  0.024
+  moyenne_28             0.017
+
+===== 5. ERREUR PAR PRODUIT (meilleur modèle) =====
++--------------------+--------------------+-----------------+-----+-----+-------------+
+|article             |ventes_moyennes_test|prevision_moyenne|MAE  |RMSE |MAE_reference|
++--------------------+--------------------+-----------------+-----+-----+-------------+
+|TRADITIONAL BAGUETTE|301.26              |281.24           |43.12|62.07|119.52       |
+|CROISSANT           |75.36               |73.24            |16.66|22.42|33.63        |
+|PAIN AU CHOCOLAT    |62.26               |58.66            |12.81|19.51|26.08        |
+|COUPE               |52.34               |53.31            |9.22 |12.21|17.15        |
+|BANETTE             |51.59               |54.84            |10.19|13.53|18.17        |
+|BAGUETTE            |45.79               |47.89            |10.05|12.87|14.16        |
+|CEREAL BAGUETTE     |13.8                |14.95            |2.97 |4.23 |5.25         |
+|SPECIAL BREAD       |11.64               |11.74            |2.33 |3.04 |3.47         |
+|BOULE 400G          |10.9                |10.62            |3.43 |5.4  |4.81         |
+|TARTELETTE          |9.78                |10.26            |4.54 |5.9  |4.99         |
+|CAMPAGNE            |9.6                 |9.84             |2.39 |3.14 |3.93         |
+|VIK BREAD           |9.57                |9.43             |3.12 |3.86 |4.54         |
+|FORMULE SANDWICH    |9.51                |10.0             |3.87 |4.84 |4.06         |
+|COOKIE              |9.26                |9.07             |3.82 |4.97 |5.51         |
+|BOULE 200G          |8.61                |8.05             |2.22 |2.85 |2.72         |
++--------------------+--------------------+-----------------+-----+-----+-------------+
+only showing top 15 rows
+
+Graphiques : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/resultats/graphiques
+Modèle sauvegardé : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/modeles/modele_prevision

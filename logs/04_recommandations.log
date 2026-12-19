@@ -1,0 +1,40 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/11 13:31:57 WARN Utils: Your hostname, khaoula, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/11 13:31:57 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/11 13:31:58 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+netlib-blas: JNI_OnLoad: dlopen(libblas.so.3) failed: libblas.so.3: cannot open shared object file: No such file or directory
+
+Dernière date connue : 2022-09-30 -> prévision pour le 2022-10-01
+Fichier de stock créé (stock = 0 partout) : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/donnees/stock_utilisable.csv
+
+===== RECOMMANDATIONS POUR LE 2022-10-01 =====
++----------+--------------------+---------+-----+--------------+--------------+----------------+----------------------+-------------------+-------+------------------+
+|date      |article             |prevision|MAE  |marge_securite|quantite_cible|stock_utilisable|jours_avant_peremption|quantite_a_preparer|surplus|reduction_proposee|
++----------+--------------------+---------+-----+--------------+--------------+----------------+----------------------+-------------------+-------+------------------+
+|2022-10-01|TRADITIONAL BAGUETTE|195.2    |43.12|21.6          |217           |0.0             |1                     |217                |-195.2 |0                 |
+|2022-10-01|COUPE               |35.2     |9.22 |4.6           |40            |0.0             |1                     |40                 |-35.2  |0                 |
+|2022-10-01|PAIN AU CHOCOLAT    |34.0     |12.81|6.4           |41            |0.0             |1                     |41                 |-34.0  |0                 |
+|2022-10-01|CROISSANT           |33.2     |16.66|8.3           |42            |0.0             |1                     |42                 |-33.2  |0                 |
+|2022-10-01|BAGUETTE            |32.6     |10.05|5.0           |38            |0.0             |1                     |38                 |-32.6  |0                 |
+|2022-10-01|BANETTE             |31.7     |10.19|5.1           |37            |0.0             |1                     |37                 |-31.7  |0                 |
+|2022-10-01|CEREAL BAGUETTE     |9.1      |2.97 |1.5           |11            |0.0             |1                     |11                 |-9.1   |0                 |
+|2022-10-01|VIK BREAD           |9.1      |3.12 |1.6           |11            |0.0             |1                     |11                 |-9.1   |0                 |
+|2022-10-01|SPECIAL BREAD       |8.7      |2.33 |1.2           |10            |0.0             |1                     |10                 |-8.7   |0                 |
+|2022-10-01|CAMPAGNE            |7.6      |2.39 |1.2           |9             |0.0             |1                     |9                  |-7.6   |0                 |
+|2022-10-01|BOULE 200G          |7.5      |2.22 |1.1           |9             |0.0             |1                     |9                  |-7.5   |0                 |
+|2022-10-01|TARTELETTE          |6.8      |4.54 |2.3           |10            |0.0             |1                     |10                 |-6.8   |0                 |
+|2022-10-01|BOULE 400G          |6.6      |3.43 |1.7           |9             |0.0             |1                     |9                  |-6.6   |0                 |
+|2022-10-01|ECLAIR              |6.5      |3.14 |1.6           |9             |0.0             |1                     |9                  |-6.5   |0                 |
+|2022-10-01|FICELLE             |5.7      |1.72 |0.9           |7             |0.0             |1                     |7                  |-5.7   |0                 |
+|2022-10-01|MOISSON             |5.3      |1.76 |0.9           |7             |0.0             |1                     |7                  |-5.3   |0                 |
+|2022-10-01|COOKIE              |5.1      |3.82 |1.9           |7             |0.0             |1                     |7                  |-5.1   |0                 |
+|2022-10-01|FORMULE SANDWICH    |5.1      |3.87 |1.9           |7             |0.0             |1                     |7                  |-5.1   |0                 |
+|2022-10-01|COMPLET             |4.9      |1.55 |0.8           |6             |0.0             |1                     |6                  |-4.9   |0                 |
+|2022-10-01|BANETTINE           |4.8      |1.48 |0.7           |6             |0.0             |1                     |6                  |-4.8   |0                 |
++----------+--------------------+---------+-----+--------------+--------------+----------------+----------------------+-------------------+-------+------------------+
+only showing top 20 rows
+Recommandations enregistrées : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/resultats/recommandations.csv

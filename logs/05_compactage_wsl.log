@@ -1,0 +1,48 @@
+﻿**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261211133826
+Nom d'utilisateur : KHAOULA\khaou
+Utilisateur runAs :  KHAOULA\khaou
+Nom de la configuration : 
+Ordinateur : KHAOULA (Microsoft Windows NT 10.0.26100.0)
+Application hôte : C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\khaou\Desktop\projet-anti-gaspillage\outils\compacter_wsl.ps1 -Vhdx C:\Users\khaou\AppData\Local\wsl\{c957bcdb-e744-483a-9e37-10693c6b4553}\ext4.vhdx
+ID de processus : 28700
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Arret de WSL...
+
+Fichier : C:\Users\khaou\AppData\Local\wsl\{c957bcdb-e744-483a-9e37-10693c6b4553}\ext4.vhdx
+Taille avant : 8.40 Go
+
+Microsoft DiskPart version 10.0.26100.1150
+
+Copyright (C) Microsoft Corporation.
+Sur l’ordinateur : KHAOULA
+
+DiskPart a correctement sélectionné le fichier de disque virtuel.
+
+  100 pour cent effectués
+
+DiskPart a correctement attaché le fichier de disque virtuel.
+
+  100 pour cent effectués
+
+DiskPart a correctement compacté le fichier de disque virtuel.
+
+DiskPart a correctement détaché le fichier de disque virtuel.
+
+Quitte DiskPart...
+Taille apres : 6.05 Go
+Espace rendu a Windows : 2.35 Go
+TERMINE
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261211133900
+**********************

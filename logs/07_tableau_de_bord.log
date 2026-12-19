@@ -1,0 +1,32 @@
+Installation de Streamlit (premiere fois)...
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: /home/khaoula/spark-venv/bin/python -m pip install --upgrade pip
+Tableau de bord : http://localhost:8501  (GARDE CETTE FENETRE OUVERTE)
+2026-12-11 13:56:17.803 Uvicorn server started on :::8501
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://172.30.112.118:8501
+  External URL: http://197.0.204.41:8501
+
+  Detected WSL. Using poll-based file watching for better compatibility. To force watchdog, set server.fileWatcherType = "watchdog".
+oula/spark-venv/lib/python3.12/site-packages/pip/_internal/cli/req_command.py", line 162, in wrapper
+    return func(self, options, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/khaoula/spark-venv/lib/python3.12/site-packages/pip/_internal/commands/install.py", line 735, in run
+    installed = install_given_reqs(
+                ^^^^^^^^^^^^^^^^^^^
+  File "/home/khaoula/spark-venv/lib/python3.12/site-packages/pip/_internal/req/__init__.py", line 86, in install_given_reqs
+    requirement.install(
+  File "/home/khaoula/spark-venv/lib/python3.12/site-packages/pip/_internal/req/req_install.py", line 832, in install
+    install_wheel(
+  File "/home/khaoula/spark-venv/lib/python3.12/site-packages/pip/_internal/operations/install/wheel.py", line 904, in install_wheel
+    _install_wheel(
+  File "/home/khaoula/spark-venv/lib/python3.12/site-packages/pip/_internal/operations/install/wheel.py", line 783, in _install_wheel
+    assert os.path.exists(pyc_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Tableau de bord : http://localhost:8501  (GARDE CETTE FENETRE OUVERTE)
+/home/khaoula/spark-venv/bin/python: No module named streamlit

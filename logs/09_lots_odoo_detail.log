@@ -1,0 +1,14 @@
+===== LOTS ET PEREMPTION : [BAG-001] Traditional Baguette =====
+Stock total AVANT : 108.0
+  ligne : WH/Stock | lot : (aucun) | en stock : 108.0 | compté en attente : 0.0
+Comptage(s) en attente annulé(s) : 1
+Péremption activée sur le produit (durée de vie 1 jour)
+Lot BAG-LOT-J0 -> péremption 2026-12-11 20:00:00 | quantité 20.0
+Lot BAG-LOT-J1 -> péremption 2026-12-12 20:00:00 | quantité 30.0
+Lot BAG-LOT-J5 -> péremption 2026-12-16 20:00:00 | quantité 58.0
+
+Stock total APRES : 108.0
+  ligne : WH/Stock | lot : BAG-LOT-J0 | péremption : 2026-12-11 20:00:00 | quantité : 20.0
+  ligne : WH/Stock | lot : BAG-LOT-J1 | péremption : 2026-12-12 20:00:00 | quantité : 30.0
+  ligne : WH/Stock | lot : BAG-LOT-J5 | péremption : 2026-12-16 20:00:00 | quantité : 58.0
+OK : stock inchangé (108.0), baguettes réparties en lots. Modifications enregistrées.

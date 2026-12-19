@@ -1,0 +1,45 @@
+﻿**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261218210003
+Nom d'utilisateur : KHAOULA\khaou
+Utilisateur runAs :  KHAOULA\khaou
+Nom de la configuration : 
+Ordinateur : KHAOULA (Microsoft Windows NT 10.0.26100.0)
+Application hôte : powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:\Users\khaou\Desktop\projet-anti-gaspillage\outils\boucle_nuit.ps1
+ID de processus : 27432
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+2026-12-18 21:00 - 1. Demarrage de MongoDB (Ubuntu/WSL)
+21:00 - 2. Odoo -> MongoDB (stock et ventes)
+
+EXPORT OK : 8 lignes de stock, 706 lignes de vente envoyees dans MongoDB
+21:00 - 3. Spark : prevision avec les donnees Odoo
+
+===== 2. RECOMMANDATIONS POUR LE 2026-12-12 (stock r├®el Odoo) =====
+             article  prevision   MAE  marge_securite  quantite_cible  stock_utilisable  jours_avant_peremption  stock_perime  quantite_a_preparer  surplus  reduction_proposee
+TRADITIONAL BAGUETTE      181.8 43.12            21.6           204.0               0.0                      99          88.0                204.0   -181.8                 0.0
+    PAIN AU CHOCOLAT       40.5 12.81             6.4            47.0              37.0                      99           0.0                 10.0     -3.5                 0.0
+               COUPE       37.0  9.22             4.6            42.0               0.0                      99           0.0                 42.0    -37.0                 0.0
+           CROISSANT       36.7 16.66             8.3            45.0              45.0                      99           0.0                  0.0      8.3                 0.0
+             BANETTE       35.9 10.19             5.1            41.0               0.0                      99           0.0                 41.0    -35.9                 0.0
+            BAGUETTE       35.3 10.05             5.0            41.0               0.0                      99           0.0                 41.0    -35.3                 0.0
+     CEREAL BAGUETTE       11.4  2.97             1.5            13.0               0.0                      99           0.0                 13.0    -11.4                 0.0
+       SPECIAL BREAD        9.6  2.33             1.2            11.0               0.0                      99           0.0                 11.0     -9.6                 0.0
+
+8 recommandations ├®crites dans MongoDB (collection recommandations).
+Dans Odoo : Pr├®visions Big Data -> ┬½ 2. Importer depuis MongoDB ┬╗.
+21:01 - 4. MongoDB -> Odoo (recommandations)
+
+IMPORT OK : 0 prévision(s) créée(s), 8 mise(s) à jour.
+21:01 - TERMINE
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261218210123
+**********************

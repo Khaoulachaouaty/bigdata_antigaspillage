@@ -1,0 +1,4 @@
+Using bundled JDK: /usr/share/logstash/jdk
+Sending Logstash logs to /var/log/logstash which is now configured via log4j2.properties
+[2026-12-12T09:42:25,116][WARN ][logstash.config.source.multilocal] Ignoring the 'pipelines.yml' file because modules or command line options are specified
+[2026-12-12T09:42:26,472][WARN ][logstash.outputs.elasticsearch][main] Restored connection to ES instance {:url=>"http://localhost:9200/"}

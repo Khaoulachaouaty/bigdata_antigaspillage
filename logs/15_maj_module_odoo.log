@@ -1,0 +1,43 @@
+﻿**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261215212849
+Nom d'utilisateur : KHAOULA\khaou
+Utilisateur runAs :  KHAOULA\khaou
+Nom de la configuration : 
+Ordinateur : KHAOULA (Microsoft Windows NT 10.0.26100.0)
+Application hôte : C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\khaou\Desktop\projet-anti-gaspillage\outils\maj_module_odoo.ps1 -Admin
+ID de processus : 15140
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Arret d'Odoo...
+Mise a jour du module anti_gaspillage dans la base admin...
+
+Code retour : 0
+2026-12-15 20:29:09,510 22596 INFO admin odoo.modules.graph: module anti_gaspillage: Unmet dependencies: board
+2026-12-15 20:29:12,807 22596 INFO admin odoo.modules.loading: Loading module anti_gaspillage (77/89)
+2026-12-15 20:29:13,081 22596 INFO admin odoo.modules.registry: module anti_gaspillage: creating or updating database tables
+2026-12-15 20:29:13,259 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/security/ir.model.access.csv
+2026-12-15 20:29:13,271 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron.xml
+2026-12-15 20:29:13,280 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/data/pricelist.xml
+2026-12-15 20:29:13,318 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron_bigdata.xml
+2026-12-15 20:29:13,327 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/anti_gaspillage_views.xml
+2026-12-15 20:29:13,545 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/prevision_views.xml
+2026-12-15 20:29:13,580 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/dashboard_views.xml
+2026-12-15 20:29:13,602 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/menus.xml
+2026-12-15 20:29:13,662 22596 INFO admin odoo.modules.loading: Module anti_gaspillage loaded in 0.86s, 268 queries (+268 other)
+
+Redemarrage d'Odoo...
+PS>Erreur de terminaison (Invoke-WebRequest) : « Le délai de l’opération a expiré. »
+Odoo repond sur http://localhost:8069
+TERMINE
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261215212923
+**********************

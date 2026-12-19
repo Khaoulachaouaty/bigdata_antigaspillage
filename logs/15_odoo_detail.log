@@ -1,0 +1,164 @@
+2026-12-12 06:29:33,954 17864 INFO ? odoo: Odoo version 17.0-20231103 
+2026-12-12 06:29:33,955 17864 INFO ? odoo: Using configuration file at C:\Program Files\Odoo 17.0.20231103\server\odoo.conf 
+2026-12-12 06:29:33,956 17864 INFO ? odoo: addons paths: ['C:\\Program Files\\Odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\program files\\odoo 17.0.20231103\\sessions\\addons\\17.0', 'c:\\program files\\odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\odoo_custom_addons'] 
+2026-12-12 06:29:33,956 17864 INFO ? odoo: database: openpg@localhost:5432 
+2026-12-12 06:29:38,249 17864 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at C:\Program Files\Odoo 17.0.20231103\thirdparty\wkhtmltopdf.exe 
+2026-12-12 06:29:39,642 17864 INFO admin odoo.modules.loading: loading 1 modules... 
+2026-12-12 06:29:39,658 17864 INFO admin odoo.modules.loading: 1 modules loaded in 0.02s, 0 queries (+0 extra) 
+2026-12-12 06:29:39,720 17864 INFO admin odoo.modules.loading: updating modules list 
+2026-12-12 06:29:39,728 17864 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-12 06:29:52,012 17864 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 06:29:52,012 17864 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 06:29:53,118 17864 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a 
+2026-12-12 06:29:53,214 17864 INFO admin odoo.modules.loading: loading 88 modules... 
+2026-12-12 06:29:58,523 17864 INFO admin odoo.modules.loading: Loading module anti_gaspillage (76/88) 
+2026-12-12 06:29:59,556 17864 INFO admin odoo.modules.registry: module anti_gaspillage: creating or updating database tables 
+2026-12-12 06:30:00,073 17864 INFO admin odoo.modules.loading: loading anti_gaspillage/security/ir.model.access.csv 
+2026-12-12 06:30:00,129 17864 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron.xml 
+2026-12-12 06:30:00,164 17864 INFO admin odoo.modules.loading: loading anti_gaspillage/data/pricelist.xml 
+2026-12-12 06:30:00,504 17864 INFO admin odoo.modules.loading: loading anti_gaspillage/views/anti_gaspillage_views.xml 
+2026-12-12 06:30:00,677 17864 INFO admin odoo.modules.loading: loading anti_gaspillage/views/prevision_views.xml 
+2026-12-12 06:30:00,746 17864 INFO admin odoo.modules.loading: loading anti_gaspillage/views/menus.xml 
+2026-12-12 06:30:00,878 17864 INFO admin odoo.modules.loading: Module anti_gaspillage loaded in 2.36s, 255 queries (+255 other) 
+2026-12-12 06:30:01,357 17864 INFO admin odoo.modules.loading: 88 modules loaded in 8.14s, 255 queries (+255 extra) 
+2026-12-12 06:30:02,844 17864 INFO admin odoo.addons.base.models.ir_model: Deleting 2310@ir.model.constraint (anti_gaspillage.constraint_anti_gaspillage_prevision_date_article_uniq) 
+2026-12-12 06:30:02,947 17864 INFO admin odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [30411] 
+2026-12-12 06:30:02,948 17864 INFO admin odoo.models.unlink: User #1 deleted ir.model.constraint records with IDs: [2310] 
+2026-12-12 06:30:04,542 17864 INFO admin odoo.modules.loading: Modules loaded. 
+2026-12-12 06:30:04,552 17864 INFO admin odoo.modules.registry: Registry loaded in 25.050s 
+2026-12-12 06:30:04,553 17864 INFO admin odoo.service.server: Initiating shutdown 
+2026-12-12 06:30:04,553 17864 INFO admin odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-12 06:30:04,553 17864 INFO admin odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  
+2026-12-12 07:46:06,159 35080 INFO ? odoo: Odoo version 17.0-20231103 
+2026-12-12 07:46:06,160 35080 INFO ? odoo: Using configuration file at C:\Program Files\Odoo 17.0.20231103\server\odoo.conf 
+2026-12-12 07:46:06,160 35080 INFO ? odoo: addons paths: ['C:\\Program Files\\Odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\program files\\odoo 17.0.20231103\\sessions\\addons\\17.0', 'c:\\program files\\odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\odoo_custom_addons'] 
+2026-12-12 07:46:06,160 35080 INFO ? odoo: database: openpg@localhost:5432 
+2026-12-12 07:46:09,394 35080 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at C:\Program Files\Odoo 17.0.20231103\thirdparty\wkhtmltopdf.exe 
+2026-12-12 07:46:09,710 35080 INFO admin odoo.modules.loading: loading 1 modules... 
+2026-12-12 07:46:09,714 35080 INFO admin odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-12 07:46:09,726 35080 INFO admin odoo.modules.loading: updating modules list 
+2026-12-12 07:46:09,729 35080 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-12 07:46:10,728 35080 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 07:46:10,728 35080 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 07:46:11,055 35080 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a 
+2026-12-12 07:46:11,088 35080 INFO admin odoo.modules.loading: loading 88 modules... 
+2026-12-12 07:46:13,212 35080 INFO admin odoo.modules.loading: Loading module anti_gaspillage (76/88) 
+2026-12-12 07:46:14,172 35080 INFO admin odoo.modules.registry: module anti_gaspillage: creating or updating database tables 
+2026-12-12 07:46:14,468 35080 INFO admin odoo.modules.loading: loading anti_gaspillage/security/ir.model.access.csv 
+2026-12-12 07:46:14,515 35080 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron.xml 
+2026-12-12 07:46:14,536 35080 INFO admin odoo.modules.loading: loading anti_gaspillage/data/pricelist.xml 
+2026-12-12 07:46:14,601 35080 INFO admin odoo.modules.loading: loading anti_gaspillage/views/anti_gaspillage_views.xml 
+2026-12-12 07:46:14,723 35080 INFO admin odoo.modules.loading: loading anti_gaspillage/views/prevision_views.xml 
+2026-12-12 07:46:14,788 35080 INFO admin odoo.modules.loading: loading anti_gaspillage/views/menus.xml 
+2026-12-12 07:46:14,907 35080 INFO admin odoo.modules.loading: Module anti_gaspillage loaded in 1.70s, 196 queries (+196 other) 
+2026-12-12 07:46:15,326 35080 INFO admin odoo.modules.loading: 88 modules loaded in 4.24s, 196 queries (+196 extra) 
+2026-12-12 07:46:18,259 35080 INFO admin odoo.modules.loading: Modules loaded. 
+2026-12-12 07:46:18,271 35080 INFO admin odoo.modules.registry: Registry loaded in 8.600s 
+2026-12-12 07:46:18,271 35080 INFO admin odoo.service.server: Initiating shutdown 
+2026-12-12 07:46:18,271 35080 INFO admin odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-12 07:46:18,271 35080 INFO admin odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  
+2026-12-12 08:16:30,663 13052 INFO ? odoo: Odoo version 17.0-20231103 
+2026-12-12 08:16:30,663 13052 INFO ? odoo: Using configuration file at C:\Program Files\Odoo 17.0.20231103\server\odoo.conf 
+2026-12-12 08:16:30,663 13052 INFO ? odoo: addons paths: ['C:\\Program Files\\Odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\program files\\odoo 17.0.20231103\\sessions\\addons\\17.0', 'c:\\program files\\odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\odoo_custom_addons'] 
+2026-12-12 08:16:30,663 13052 INFO ? odoo: database: openpg@localhost:5432 
+2026-12-12 08:16:30,926 13052 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at C:\Program Files\Odoo 17.0.20231103\thirdparty\wkhtmltopdf.exe 
+2026-12-12 08:16:31,289 13052 INFO admin odoo.modules.loading: loading 1 modules... 
+2026-12-12 08:16:31,294 13052 INFO admin odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-12 08:16:31,307 13052 INFO admin odoo.modules.loading: updating modules list 
+2026-12-12 08:16:31,310 13052 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-12 08:16:31,949 13052 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 08:16:31,949 13052 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 08:16:32,348 13052 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a 
+2026-12-12 08:16:32,390 13052 INFO admin odoo.modules.loading: loading 88 modules... 
+2026-12-12 08:16:35,530 13052 INFO admin odoo.modules.loading: Loading module anti_gaspillage (76/88) 
+2026-12-12 08:16:36,672 13052 INFO admin odoo.modules.registry: module anti_gaspillage: creating or updating database tables 
+2026-12-12 08:16:37,075 13052 INFO admin odoo.modules.loading: loading anti_gaspillage/security/ir.model.access.csv 
+2026-12-12 08:16:37,135 13052 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron.xml 
+2026-12-12 08:16:37,148 13052 INFO admin odoo.modules.loading: loading anti_gaspillage/data/pricelist.xml 
+2026-12-12 08:16:37,196 13052 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron_bigdata.xml 
+2026-12-12 08:16:37,200 13052 INFO admin odoo.modules.loading: loading anti_gaspillage/views/anti_gaspillage_views.xml 
+2026-12-12 08:16:37,305 13052 INFO admin odoo.modules.loading: loading anti_gaspillage/views/prevision_views.xml 
+2026-12-12 08:16:37,351 13052 INFO admin odoo.modules.loading: loading anti_gaspillage/views/menus.xml 
+2026-12-12 08:16:37,440 13052 INFO admin odoo.modules.loading: Module anti_gaspillage loaded in 1.91s, 203 queries (+203 other) 
+2026-12-12 08:16:37,866 13052 INFO admin odoo.modules.loading: 88 modules loaded in 5.48s, 203 queries (+203 extra) 
+2026-12-12 08:16:40,513 13052 INFO admin odoo.modules.loading: Modules loaded. 
+2026-12-12 08:16:40,519 13052 INFO admin odoo.modules.registry: Registry loaded in 9.279s 
+2026-12-12 08:16:40,519 13052 INFO admin odoo.service.server: Initiating shutdown 
+2026-12-12 08:16:40,519 13052 INFO admin odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-12 08:16:40,519 13052 INFO admin odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  
+2026-12-12 08:41:03,899 17300 INFO ? odoo: Odoo version 17.0-20231103 
+2026-12-12 08:41:03,899 17300 INFO ? odoo: Using configuration file at C:\Program Files\Odoo 17.0.20231103\server\odoo.conf 
+2026-12-12 08:41:03,899 17300 INFO ? odoo: addons paths: ['C:\\Program Files\\Odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\program files\\odoo 17.0.20231103\\sessions\\addons\\17.0', 'c:\\program files\\odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\odoo_custom_addons'] 
+2026-12-12 08:41:03,899 17300 INFO ? odoo: database: openpg@localhost:5432 
+2026-12-12 08:41:04,081 17300 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at C:\Program Files\Odoo 17.0.20231103\thirdparty\wkhtmltopdf.exe 
+2026-12-12 08:41:04,391 17300 INFO admin odoo.modules.loading: loading 1 modules... 
+2026-12-12 08:41:04,395 17300 INFO admin odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-12 08:41:04,411 17300 INFO admin odoo.modules.loading: updating modules list 
+2026-12-12 08:41:04,416 17300 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-12 08:41:05,088 17300 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 08:41:05,088 17300 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-12 08:41:05,411 17300 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a 
+2026-12-12 08:41:05,442 17300 INFO admin odoo.modules.loading: loading 88 modules... 
+2026-12-12 08:41:08,872 17300 INFO admin odoo.modules.loading: Loading module anti_gaspillage (76/88) 
+2026-12-12 08:41:10,226 17300 INFO admin odoo.modules.registry: module anti_gaspillage: creating or updating database tables 
+2026-12-12 08:41:10,265 17300 INFO admin odoo.models: Prepare computation of anti.gaspillage.valeur_vendue 
+2026-12-12 08:41:10,265 17300 INFO admin odoo.models: Prepare computation of anti.gaspillage.valeur_jetee 
+2026-12-12 08:41:10,265 17300 INFO admin odoo.models: Prepare computation of anti.gaspillage.quantite_jetee 
+2026-12-12 08:41:10,265 17300 INFO admin odoo.models: Prepare computation of anti.gaspillage.quantite_sauvee 
+2026-12-12 08:41:10,642 17300 INFO admin odoo.modules.loading: loading anti_gaspillage/security/ir.model.access.csv 
+2026-12-12 08:41:10,680 17300 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron.xml 
+2026-12-12 08:41:10,689 17300 INFO admin odoo.modules.loading: loading anti_gaspillage/data/pricelist.xml 
+2026-12-12 08:41:10,737 17300 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron_bigdata.xml 
+2026-12-12 08:41:10,748 17300 INFO admin odoo.modules.loading: loading anti_gaspillage/views/anti_gaspillage_views.xml 
+2026-12-12 08:41:10,941 17300 INFO admin odoo.modules.loading: loading anti_gaspillage/views/prevision_views.xml 
+2026-12-12 08:41:11,084 17300 INFO admin odoo.modules.loading: loading anti_gaspillage/views/menus.xml 
+2026-12-12 08:41:11,190 17300 INFO admin odoo.modules.loading: Module anti_gaspillage loaded in 2.32s, 241 queries (+241 other) 
+2026-12-12 08:41:11,365 17300 INFO admin odoo.modules.loading: 88 modules loaded in 5.92s, 241 queries (+241 extra) 
+2026-12-12 08:41:11,714 17300 INFO admin odoo.addons.base.models.ir_model: Deleting 2320@ir.model.constraint (anti_gaspillage.constraint_anti_gaspillage_prevision_date_article_uniq) 
+2026-12-12 08:41:11,743 17300 INFO admin odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [30658] 
+2026-12-12 08:41:11,743 17300 INFO admin odoo.models.unlink: User #1 deleted ir.model.constraint records with IDs: [2320] 
+2026-12-12 08:41:13,114 17300 INFO admin odoo.modules.loading: Modules loaded. 
+2026-12-12 08:41:13,123 17300 INFO admin odoo.modules.registry: Registry loaded in 8.782s 
+2026-12-12 08:41:13,123 17300 INFO admin odoo.service.server: Initiating shutdown 
+2026-12-12 08:41:13,123 17300 INFO admin odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-12 08:41:13,123 17300 INFO admin odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  
+2026-12-15 20:28:57,666 22596 INFO ? odoo: Odoo version 17.0-20231103 
+2026-12-15 20:28:57,667 22596 INFO ? odoo: Using configuration file at C:\Program Files\Odoo 17.0.20231103\server\odoo.conf 
+2026-12-15 20:28:57,667 22596 INFO ? odoo: addons paths: ['C:\\Program Files\\Odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\program files\\odoo 17.0.20231103\\sessions\\addons\\17.0', 'c:\\program files\\odoo 17.0.20231103\\server\\odoo\\addons', 'c:\\odoo_custom_addons'] 
+2026-12-15 20:28:57,667 22596 INFO ? odoo: database: openpg@localhost:5432 
+2026-12-15 20:29:00,230 22596 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at C:\Program Files\Odoo 17.0.20231103\thirdparty\wkhtmltopdf.exe 
+2026-12-15 20:29:01,176 22596 INFO admin odoo.modules.loading: loading 1 modules... 
+2026-12-15 20:29:01,183 22596 INFO admin odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-15 20:29:01,205 22596 INFO admin odoo.modules.loading: updating modules list 
+2026-12-15 20:29:01,210 22596 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-15 20:29:08,875 22596 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-15 20:29:08,875 22596 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Anti-Gaspillage Alimentaire'] to user __system__ #1 via n/a 
+2026-12-15 20:29:09,412 22596 INFO admin odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['Dashboards'] to user __system__ #1 via n/a 
+2026-12-15 20:29:09,510 22596 INFO admin odoo.modules.graph: module anti_gaspillage: Unmet dependencies: board 
+2026-12-15 20:29:09,511 22596 INFO admin odoo.modules.loading: loading 87 modules... 
+2026-12-15 20:29:12,210 22596 INFO admin odoo.modules.loading: 87 modules loaded in 2.70s, 0 queries (+0 extra) 
+2026-12-15 20:29:12,212 22596 INFO admin odoo.modules.loading: loading 88 modules... 
+2026-12-15 20:29:12,213 22596 INFO admin odoo.modules.loading: Loading module board (60/88) 
+2026-12-15 20:29:12,522 22596 INFO admin odoo.modules.registry: module board: creating or updating database tables 
+2026-12-15 20:29:12,675 22596 INFO admin odoo.modules.loading: loading board/security/ir.model.access.csv 
+2026-12-15 20:29:12,718 22596 INFO admin odoo.modules.loading: loading board/views/board_views.xml 
+2026-12-15 20:29:12,804 22596 INFO admin odoo.modules.loading: Module board loaded in 0.59s, 68 queries (+68 other) 
+2026-12-15 20:29:12,804 22596 INFO admin odoo.modules.loading: 88 modules loaded in 0.59s, 68 queries (+68 extra) 
+2026-12-15 20:29:12,807 22596 INFO admin odoo.modules.loading: loading 89 modules... 
+2026-12-15 20:29:12,807 22596 INFO admin odoo.modules.loading: Loading module anti_gaspillage (77/89) 
+2026-12-15 20:29:13,081 22596 INFO admin odoo.modules.registry: module anti_gaspillage: creating or updating database tables 
+2026-12-15 20:29:13,259 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/security/ir.model.access.csv 
+2026-12-15 20:29:13,271 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron.xml 
+2026-12-15 20:29:13,280 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/data/pricelist.xml 
+2026-12-15 20:29:13,318 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron_bigdata.xml 
+2026-12-15 20:29:13,327 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/anti_gaspillage_views.xml 
+2026-12-15 20:29:13,545 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/prevision_views.xml 
+2026-12-15 20:29:13,580 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/dashboard_views.xml 
+2026-12-15 20:29:13,602 22596 INFO admin odoo.modules.loading: loading anti_gaspillage/views/menus.xml 
+2026-12-15 20:29:13,662 22596 INFO admin odoo.modules.loading: Module anti_gaspillage loaded in 0.86s, 268 queries (+268 other) 
+2026-12-15 20:29:13,663 22596 INFO admin odoo.modules.loading: 89 modules loaded in 0.86s, 268 queries (+268 extra) 
+2026-12-15 20:29:15,280 22596 INFO admin odoo.modules.loading: Modules loaded. 
+2026-12-15 20:29:15,285 22596 INFO admin odoo.modules.registry: Registry loaded in 14.203s 
+2026-12-15 20:29:15,285 22596 INFO admin odoo.service.server: Initiating shutdown 
+2026-12-15 20:29:15,285 22596 INFO admin odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-15 20:29:15,285 22596 INFO admin odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  

@@ -1,0 +1,66 @@
+﻿**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261211142444
+Nom d'utilisateur : KHAOULA\khaou
+Utilisateur runAs :  KHAOULA\khaou
+Nom de la configuration : 
+Ordinateur : KHAOULA (Microsoft Windows NT 10.0.26100.0)
+Application hôte : C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\khaou\Desktop\projet-anti-gaspillage\outils\installer_module_odoo.ps1 -Admin
+ID de processus : 10192
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+C:\Program Files\Odoo 17.0.20231103\server\odoo.conf : True
+C:\Program Files\Odoo 17.0.20231103\python\python.exe : True
+C:\Program Files\Odoo 17.0.20231103\server\odoo-bin : True
+
+===== 1. addons_path =====
+addons_path = c:\program files\odoo 17.0.20231103\server\odoo\addons,C:\odoo_custom_addons
+data_dir = C:\Program Files\Odoo 17.0.20231103\sessions
+db_name = False
+http_port = 8069
+logfile = C:\Program Files\Odoo 17.0.20231103\server\odoo.log
+addons_path contient deja C:\odoo_custom_addons
+
+===== 2. pymongo dans le Python d'Odoo =====
+pip 23.3.1 from C:\Program Files\Odoo 17.0.20231103\python\lib\site-packages\pip (python 3.10)
+
+pymongo 4.18.3
+
+===== 3. Base(s) de donnees =====
+Bases trouvees : admin, db1
+Base 'admin' -> BAG-001;S00001;WH/MO/00002 = 1;1;1   (lecture seule)
+Base 'db1' -> BAG-001;S00001;WH/MO/00002 = ERREUR:  la relation ┬½ sale_order ┬╗ n'existe pas LINE 1: ...t_code='BAG-001') || ';' || (SELECT count(*) FROM sale_order...                                                              ^   (lecture seule)
+Base choisie : admin
+
+===== 4. Service Odoo =====
+Service : odoo-server-17.0  compte : NT Authority\LocalService
+AVERTISSEMENT : Attente de l’arrêt du service « odoo-server-17.0 (odoo-server-17.0) »…
+
+===== 5. Installation du module dans la base 'admin' =====
+
+Code retour : 0
+2026-12-11 13:25:20,854 9748 INFO admin odoo.modules.loading: Loading module anti_gaspillage (76/88)
+2026-12-11 13:25:21,123 9748 INFO admin odoo.modules.registry: module anti_gaspillage: creating or updating database tables
+2026-12-11 13:25:21,964 9748 INFO admin odoo.modules.loading: loading anti_gaspillage/security/ir.model.access.csv
+2026-12-11 13:25:22,078 9748 INFO admin odoo.modules.loading: loading anti_gaspillage/data/ir_cron.xml
+2026-12-11 13:25:22,184 9748 INFO admin odoo.modules.loading: loading anti_gaspillage/views/anti_gaspillage_views.xml
+2026-12-11 13:25:22,386 9748 INFO admin odoo.modules.loading: loading anti_gaspillage/views/prevision_views.xml
+2026-12-11 13:25:22,420 9748 INFO admin odoo.modules.loading: loading anti_gaspillage/views/menus.xml
+2026-12-11 13:25:22,661 9748 INFO admin odoo.modules.loading: Module anti_gaspillage loaded in 1.81s, 189 queries (+189 other)
+
+===== 6. Redemarrage d'Odoo =====
+PS>Erreur de terminaison (Invoke-WebRequest) : « Le délai de l’opération a expiré. »
+PS>Erreur de terminaison (Invoke-WebRequest) : « Le délai de l’opération a expiré. »
+Odoo repond sur http://localhost:8069
+TERMINE
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261211142538
+**********************

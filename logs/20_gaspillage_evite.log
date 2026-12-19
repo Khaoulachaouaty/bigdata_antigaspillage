@@ -1,0 +1,27 @@
+
+===== SIMULATION du 2022-07-01 au 2022-09-30 : 90 jours, 49 produits =====
++---------------------+--------------+----------+--------+--------+-------------------+-------------------+-----------------+
+|methode              |ventes_reelles|production|invendus|ruptures|valeur_invendus_eur|valeur_ruptures_eur|taux_invendus_pct|
++---------------------+--------------+----------+--------+--------+-------------------+-------------------+-----------------+
+|Méthode naïve        |73958.0       |92323     |26314.0 |7949.0  |42462.0            |12158.0            |28.5             |
+|Prévision MLlib (GBT)|73958.0       |83139     |14780.0 |5599.0  |27791.0            |9032.0             |17.8             |
++---------------------+--------------+----------+--------+--------+-------------------+-------------------+-----------------+
+
+Invendus évités : 11534 articles (44 %), soit 14671 € sur 90 jours (128 articles/jour)
+Ruptures : 7949 (naïve) -> 5599 (MLlib)
+
+Produits où le gaspillage évité est le plus grand :
++--------------------+--------------+--------------+---------------+
+|article             |invendus_naive|invendus_mllib|invendus_evites|
++--------------------+--------------+--------------+---------------+
+|TRADITIONAL BAGUETTE|8177.0        |2083.0        |6094.0         |
+|CROISSANT           |2520.0        |1165.0        |1355.0         |
+|PAIN AU CHOCOLAT    |1969.0        |768.0         |1201.0         |
+|COUPE               |1270.0        |757.0         |513.0          |
+|BANETTE             |1358.0        |972.0         |386.0          |
+|BAGUETTE            |1128.0        |901.0         |227.0          |
+|COOKIE              |449.0         |290.0         |159.0          |
+|KOUIGN AMANN        |387.0         |253.0         |134.0          |
++--------------------+--------------+--------------+---------------+
+only showing top 8 rows
+Bilan enregistré dans MongoDB (collection gaspillage_evite).

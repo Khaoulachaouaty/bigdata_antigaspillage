@@ -1,0 +1,32 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/11 13:29:35 WARN Utils: Your hostname, khaoula, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/11 13:29:35 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/11 13:29:36 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+===== 1. INGESTION =====
+Lignes dans le CSV brut : 234005
+Lignes après nettoyage   : 232710
+Lignes supprimées        : 1295 (quantité <= 0 ou valeur manquante)
+Période : du 2021-01-02 au 2022-09-30 — 600 jours d'ouverture, 149 produits
+
+Aperçu des données nettoyées :
++----------+-----+-------------+--------------------+--------+----------+----------------+-----+----+------------+
+|date      |time |ticket_number|article             |Quantity|unit_price|chiffre_affaires|annee|mois|jour_semaine|
++----------+-----+-------------+--------------------+--------+----------+----------------+-----+----+------------+
+|2021-01-02|08:38|150040       |BAGUETTE            |1.0     |0.9       |0.9             |2021 |1   |Saturday    |
+|2021-01-02|08:38|150040       |PAIN AU CHOCOLAT    |3.0     |1.2       |3.6             |2021 |1   |Saturday    |
+|2021-01-02|09:14|150041       |PAIN AU CHOCOLAT    |2.0     |1.2       |2.4             |2021 |1   |Saturday    |
+|2021-01-02|09:14|150041       |PAIN                |1.0     |1.15      |1.15            |2021 |1   |Saturday    |
+|2021-01-02|09:25|150042       |TRADITIONAL BAGUETTE|5.0     |1.2       |6.0             |2021 |1   |Saturday    |
++----------+-----+-------------+--------------------+--------+----------+----------------+-----+----+------------+
+only showing top 5 rows
+
+===== STOCKAGE =====
+CSV brut        : 14.68 Mo
+Parquet (lake)  : 2.04 Mo
+Gain de place   : 86 %
+Données enregistrées dans : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/lake/ventes_nettoyees

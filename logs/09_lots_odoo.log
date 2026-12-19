@@ -1,0 +1,44 @@
+﻿**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261211144620
+Nom d'utilisateur : KHAOULA\khaou
+Utilisateur runAs :  KHAOULA\khaou
+Nom de la configuration : 
+Ordinateur : KHAOULA (Microsoft Windows NT 10.0.26100.0)
+Application hôte : C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\khaou\Desktop\projet-anti-gaspillage\outils\corriger_lots_odoo.ps1 -Admin
+ID de processus : 27404
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Arret d'Odoo...
+Commande : "C:\Program Files\Odoo 17.0.20231103\python\python.exe" "C:\Program Files\Odoo 17.0.20231103\server\odoo-bin" shell -c "C:\Program Files\Odoo 17.0.20231103\server\odoo.conf" -d admin --no-http --log-level=warn < "C:\Users\khaou\Desktop\projet-anti-gaspillage\outils\lots_bag.py" > "C:\Users\khaou\Desktop\projet-anti-gaspillage\logs\09_lots_odoo_detail.log" 2>&1
+
+===== LOTS ET PEREMPTION : [BAG-001] Traditional Baguette =====
+Stock total AVANT : 108.0
+  ligne : WH/Stock | lot : (aucun) | en stock : 108.0 | compté en attente : 0.0
+Comptage(s) en attente annulé(s) : 1
+Péremption activée sur le produit (durée de vie 1 jour)
+Lot BAG-LOT-J0 -> péremption 2026-12-11 20:00:00 | quantité 20.0
+Lot BAG-LOT-J1 -> péremption 2026-12-12 20:00:00 | quantité 30.0
+Lot BAG-LOT-J5 -> péremption 2026-12-16 20:00:00 | quantité 58.0
+
+Stock total APRES : 108.0
+  ligne : WH/Stock | lot : BAG-LOT-J0 | péremption : 2026-12-11 20:00:00 | quantité : 20.0
+  ligne : WH/Stock | lot : BAG-LOT-J1 | péremption : 2026-12-12 20:00:00 | quantité : 30.0
+  ligne : WH/Stock | lot : BAG-LOT-J5 | péremption : 2026-12-16 20:00:00 | quantité : 58.0
+OK : stock inchangé (108.0), baguettes réparties en lots. Modifications enregistrées.
+
+Redemarrage d'Odoo...
+PS>Erreur de terminaison (Invoke-WebRequest) : « Le délai de l’opération a expiré. »
+Odoo repond sur http://localhost:8069
+TERMINE
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261211144640
+**********************

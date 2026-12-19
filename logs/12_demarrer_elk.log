@@ -1,0 +1,5 @@
+Elasticsearch pret ("status":"green")
+    "number" : "8.19.26",
+Kibana pret : http://localhost:5601
+
+ELK fonctionne : Kibana sur http://localhost:5601  —  GARDE CETTE FENETRE OUVERTE (la fermer arrete ELK).

@@ -1,0 +1,76 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/11 13:30:00 WARN Utils: Your hostname, khaoula, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/11 13:30:00 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/11 13:30:01 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+===== A. TOP 10 DES PRODUITS LES PLUS VENDUS =====
++--------------------+---------------+----------------+----------+
+|article             |quantite_totale|chiffre_affaires|prix_moyen|
++--------------------+---------------+----------------+----------+
+|TRADITIONAL BAGUETTE|118093.0       |145533.75       |1.23      |
+|CROISSANT           |29822.0        |33770.45        |1.13      |
+|PAIN AU CHOCOLAT    |25367.0        |31262.15        |1.23      |
+|COUPE               |23601.0        |3540.15         |0.15      |
+|BANETTE             |22870.0        |24704.3         |1.08      |
+|BAGUETTE            |22156.0        |20578.2         |0.93      |
+|CEREAL BAGUETTE     |7478.0         |9538.05         |1.28      |
+|SPECIAL BREAD       |5488.0         |13498.6         |2.46      |
+|FORMULE SANDWICH    |5285.0         |35419.5         |6.7       |
+|TARTELETTE          |5051.0         |10398.5         |2.06      |
++--------------------+---------------+----------------+----------+
+only showing top 10 rows
+===== B. VENTES PAR PRODUIT ET PAR DATE =====
+Nombre de lignes : 29202
+
+===== C. 10 PRODUITS LES MOINS VENDUS =====
++----------------------+---------------+----------------+----------+
+|article               |quantite_totale|chiffre_affaires|prix_moyen|
++----------------------+---------------+----------------+----------+
+|CAKE                  |1.0            |3.0             |3.0       |
+|ARTICLE 295           |1.0            |0.0             |0.0       |
+|PLATPREPARE6,00       |1.0            |6.0             |6.0       |
+|TROIS CHOCOLAT        |1.0            |3.0             |3.0       |
+|DOUCEUR D HIVER       |1.0            |3.0             |3.0       |
+|SACHET DE VIENNOISERIE|1.0            |4.0             |4.0       |
+|PAIN NOIR             |1.0            |0.6             |0.6       |
+|PLAT 6.50E            |1.0            |6.5             |6.5       |
+|REDUCTION SUCREES 24  |1.0            |15.0            |15.0      |
+|TARTELETTE COCKTAIL   |2.0            |6.0             |3.0       |
++----------------------+---------------+----------------+----------+
+only showing top 10 rows
+===== E. PRODUITS AUX VENTES LES PLUS REGULIERES (CV croissant) =====
++----------------+-------------------+----------+--------------+----------------+---------------------+
+|article         |moyenne_quotidienne|ecart_type|jours_observes|jours_sans_vente|coefficient_variation|
++----------------+-------------------+----------+--------------+----------------+---------------------+
+|BANETTINE       |4.88               |2.21      |637           |42              |0.45                 |
+|COMPLET         |5.57               |2.82      |637           |45              |0.51                 |
+|BAGUETTE        |34.78              |18.64     |637           |37              |0.54                 |
+|MOISSON         |5.3                |2.94      |637           |45              |0.55                 |
+|SPECIAL BREAD   |8.62               |4.7       |637           |39              |0.55                 |
+|VIENNOISE       |3.57               |2.06      |61            |11              |0.58                 |
+|COUPE           |37.05              |21.98     |637           |37              |0.59                 |
+|BANETTE         |35.9               |21.33     |637           |37              |0.59                 |
+|PAIN AUX RAISINS|4.3                |2.64      |637           |55              |0.61                 |
+|PAIN BANETTE    |4.76               |2.89      |637           |47              |0.61                 |
++----------------+-------------------+----------+--------------+----------------+---------------------+
+only showing top 10 rows
+Nombre de produits réguliers : 59
+===== F. VENTES MOYENNES PAR JOUR DE LA SEMAINE =====
++------------+-------------------------+----------------+
+|jour_semaine|quantite_moyenne_par_jour|nb_jours_ouverts|
++------------+-------------------------+----------------+
+|Sunday      |919.8                    |91              |
+|Saturday    |691.7                    |90              |
+|Monday      |545.6                    |88              |
+|Friday      |532.3                    |91              |
+|Wednesday   |512.5                    |62              |
+|Thursday    |508.0                    |89              |
+|Tuesday     |480.9                    |89              |
++------------+-------------------------+----------------+
+
+Résultats Parquet : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/lake/analyses
+Résultats CSV     : /mnt/c/Users/khaou/Desktop/projet-anti-gaspillage/resultats

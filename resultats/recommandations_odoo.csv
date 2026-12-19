@@ -1,0 +1,9 @@
+date,article,prevision,MAE,marge_securite,quantite_cible,stock_utilisable,jours_avant_peremption,stock_perime,quantite_a_preparer,surplus,reduction_proposee,source
+2026-12-12,TRADITIONAL BAGUETTE,181.8,43.12,21.6,204.0,0.0,99,88.0,204.0,-181.8,0.0,odoo
+2026-12-12,PAIN AU CHOCOLAT,40.5,12.81,6.4,47.0,37.0,99,0.0,10.0,-3.5,0.0,odoo
+2026-12-12,COUPE,37.0,9.22,4.6,42.0,0.0,99,0.0,42.0,-37.0,0.0,odoo
+2026-12-12,CROISSANT,36.7,16.66,8.3,45.0,45.0,99,0.0,0.0,8.3,0.0,odoo
+2026-12-12,BANETTE,35.9,10.19,5.1,41.0,0.0,99,0.0,41.0,-35.9,0.0,odoo
+2026-12-12,BAGUETTE,35.3,10.05,5.0,41.0,0.0,99,0.0,41.0,-35.3,0.0,odoo
+2026-12-12,CEREAL BAGUETTE,11.4,2.97,1.5,13.0,0.0,99,0.0,13.0,-11.4,0.0,odoo
+2026-12-12,SPECIAL BREAD,9.6,2.33,1.2,11.0,0.0,99,0.0,11.0,-9.6,0.0,odoo

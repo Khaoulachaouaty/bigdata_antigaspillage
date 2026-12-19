@@ -1,0 +1,4 @@
+modele,MAE,RMSE
+Référence naïve (moy. 4 mêmes jours),7.21,23.18
+Random Forest,5.17,17.3
+Gradient-Boosted Trees,4.08,10.88
